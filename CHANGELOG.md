@@ -1,5 +1,9 @@
 # 更新日志
 
+## v3.1.2
+
+- 修复 AstrBot 4.30+ 的 `AgentWakeupEvent` 被请求处理器误处理并触发 `bot` 属性错误。
+
 ## v3.1.1
 
 - 仓库迁移到 https://github.com/Zhalstar 账号下
