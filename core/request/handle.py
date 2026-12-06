@@ -44,6 +44,8 @@ class RequestHandle:
 
     async def handle_raw(self, event: AiocqhttpMessageEvent):
         raw = getattr(event.message_obj, "raw_message", None)
+        if not isinstance(raw, dict) or raw.get("post_type") != "request":
+            return
         req = await BaseRequest.from_raw(event.bot, raw)
         if not req:
             return
